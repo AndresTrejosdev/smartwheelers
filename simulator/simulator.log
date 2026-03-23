@@ -1,0 +1,44 @@
+2026-03-23 15:35:44 | INFO     | smartwheelers.gps         | GPS Simulator inicializado — lat=4.813300 lng=-75.696100 speed=15.0 km/h
+2026-03-23 15:35:44 | INFO     | smartwheelers.motion      | Motion Sensor (MPU-6050) inicializado
+2026-03-23 15:35:44 | INFO     | smartwheelers.gsm         | GSM Module (SIM800L) inicializado — modo=wifi operator=Movistar CO
+2026-03-23 15:35:44 | INFO     | smartwheelers.relay       | Relay Controller inicializado — estado=closed
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        | =======================================================
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        |   SmartWheelers Simulator v1.0
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        |   Device ID    : scooter_001
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        |   Firebase     : Deshabilitado
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        |   Tamper test  : Inactivo
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        |   Intervalo    : 30 segundos
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        | =======================================================
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        | Simulador iniciado — presiona Ctrl+C para detener
+2026-03-23 15:35:44 | INFO     | smartwheelers.main        | ── Ciclo #1 ──────────────────────────────
+2026-03-23 15:35:44 | INFO     | smartwheelers.gps         | GPS tick #1 — lat=4.813299 lng=-75.696091 speed=0.0 km/h
+2026-03-23 15:35:44 | INFO     | smartwheelers.gsm         | GSM tick #1 — modo=wifi latencia=18ms
+2026-03-23 15:36:02 | INFO     | smartwheelers.main        | Apagando simulador...
+2026-03-23 15:36:14 | INFO     | smartwheelers.main        | Apagando simulador...
+2026-03-23 15:36:14 | INFO     | smartwheelers.main        | Simulador finalizado — 1 ciclos ejecutados
+2026-03-23 15:36:33 | INFO     | smartwheelers.gps         | GPS Simulator inicializado — lat=4.813300 lng=-75.696100 speed=15.0 km/h
+2026-03-23 15:36:33 | INFO     | smartwheelers.motion      | Motion Sensor (MPU-6050) inicializado
+2026-03-23 15:36:33 | INFO     | smartwheelers.gsm         | GSM Module (SIM800L) inicializado — modo=wifi operator=Claro CO
+2026-03-23 15:36:33 | INFO     | smartwheelers.relay       | Relay Controller inicializado — estado=closed
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        | =======================================================
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        |   SmartWheelers Simulator v1.0
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        |   Device ID    : scooter_001
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        |   Firebase     : Deshabilitado
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        |   Tamper test  : Inactivo
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        |   Intervalo    : 30 segundos
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        | =======================================================
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        | Simulador iniciado — presiona Ctrl+C para detener
+2026-03-23 15:36:33 | INFO     | smartwheelers.main        | ── Ciclo #1 ──────────────────────────────
+2026-03-23 15:36:33 | INFO     | smartwheelers.gps         | GPS tick #1 — lat=4.813308 lng=-75.696095 speed=0.0 km/h
+2026-03-23 15:36:33 | WARNING  | smartwheelers.gsm         | Cambio de conexión: wifi → gsm
+2026-03-23 15:36:33 | INFO     | smartwheelers.gsm         | GSM tick #1 — modo=gsm latencia=181ms
+2026-03-23 15:37:03 | INFO     | smartwheelers.main        | ── Ciclo #2 ──────────────────────────────
+2026-03-23 15:37:03 | INFO     | smartwheelers.gps         | GPS tick #2 — lat=4.814151 lng=-75.695045 speed=19.4 km/h
+2026-03-23 15:37:03 | INFO     | smartwheelers.gsm         | GSM tick #2 — modo=gsm latencia=733ms
+2026-03-23 15:37:33 | INFO     | smartwheelers.main        | ── Ciclo #3 ──────────────────────────────
+2026-03-23 15:37:33 | INFO     | smartwheelers.gps         | GPS tick #3 — lat=4.814576 lng=-75.694529 speed=14.2 km/h
+2026-03-23 15:37:33 | WARNING  | smartwheelers.gsm         | Cambio de conexión: gsm → wifi
+2026-03-23 15:37:33 | INFO     | smartwheelers.gsm         | GSM tick #3 — modo=wifi latencia=45ms
+2026-03-23 15:37:42 | INFO     | smartwheelers.main        | Apagando simulador...
+2026-03-23 15:38:00 | INFO     | smartwheelers.main        | Apagando simulador...
+2026-03-23 15:38:03 | INFO     | smartwheelers.main        | Simulador finalizado — 3 ciclos ejecutados
