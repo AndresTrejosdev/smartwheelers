@@ -1,0 +1,1 @@
+﻿{`n  "extends": "expo/tsconfig.base",`n  "compilerOptions": {`n    "strict": true`n  },`n  "include": [`n    "**/*.ts",`n    "**/*.tsx",`n    ".expo/types/**/*.d.ts",`n    "expo-env.d.ts"`n  ]`n}
